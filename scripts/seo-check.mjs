@@ -266,7 +266,7 @@ for (const [routePath, html] of documents) {
 }
 for (const lang of ['', '/en']) {
   const homeProjects = documents.get(`${lang}/`) ?? ''
-  for (const website of ['https://greentherapy.co.il/', 'https://shimonphotos.com/', 'https://ilanshacar.netlify.app/']) {
+  for (const website of ['https://greentherapy.co.il/', 'https://shimonphotos.com/', 'https://ilan-fn.com/']) {
     if (!homeProjects.includes(`href="${website}"`)) fail('Missing requested homepage featured project: ' + website + ' in ' + lang)
   }
   if (!homeProjects.includes('src="https://greentherapy.co.il/assets/green-therapy-logo.webp"')) fail('Green Therapy logo is missing from the homepage: ' + lang)
