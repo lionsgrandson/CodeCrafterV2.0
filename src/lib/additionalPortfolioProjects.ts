@@ -1,6 +1,20 @@
 // Additional portfolio projects, with localized descriptions and project media.
 export const additionalPortfolioProjects = [
   {
+    "id": "bzk",
+    "title": {
+      "he": "BZK — בן זאב וקרביץ",
+      "en": "BZK — Ben Zeev & Kravitz"
+    },
+    "description": {
+      "he": "אתר תדמית למשרד עורכי הדין בן זאב וקרביץ בכפר סבא, המציג נזקי גוף, ביטוח לאומי וביטוחים, דיני משפחה ומקרקעין, מידע על עורכי הדין ואפשרות ליצירת קשר.",
+      "en": "The BZK law firm's website in Kfar Saba, presenting personal injury, National Insurance and insurance, family law and real estate services, attorney profiles, and contact information."
+    },
+    "link": "https://bzk.co.il/",
+    "image": "https://bzk.co.il/images/bzk-social.png"
+  },
+
+  {
     "id": "codesite",
     "title": {
       "he": "CodeSite",
