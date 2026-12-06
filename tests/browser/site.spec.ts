@@ -257,7 +257,7 @@ test('only the three requested projects appear on the homepage', async ({ page }
     await page.goto(localizePath('', lang))
     const cards = page.locator('#portfolio .portfolio-inner-card, #portfolio .group')
     await expect(cards).toHaveCount(3)
-    for (const slug of ['greentherapy.co.il', 'shimonphotos.com', 'ilanshacar.netlify.app']) {
+    for (const slug of ['greentherapy.co.il', 'shimonphotos.com', 'ilan-fn.com']) {
       await expect(page.locator('#portfolio a[href*="' + slug + '"]')).toHaveCount(1)
     }
     await expect(page.locator('#portfolio a[href*="ykadosh.co.il"]')).toHaveCount(0)
