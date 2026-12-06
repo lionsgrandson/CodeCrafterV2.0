@@ -37,7 +37,7 @@ export const additionalPortfolioProjects = [
       "he": "אתר שירותים פיננסיים לאילן שחר המציג תחומי פנסיה, פיננסים וביטוח, עם מבנה תוכן בעברית, ניווט ברור והתאמה למובייל.",
       "en": "A Hebrew-language financial-services website for Ilan Shachar covering pension, financial, and insurance topics, with clear navigation and a responsive layout."
     },
-    "link": "https://ilanshacar.netlify.app/",
+    "link": "https://ilan-fn.com/",
     "image": "/portfolio/ilan-shachar-logo.webp"
   },
   {
