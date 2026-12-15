@@ -120,7 +120,7 @@ export function Portfolio({
 
   return (
     <section
-      className={`${standalone ? 'portfolio-standalone pt-28 md:pt-32 pb-20 md:pb-24' : 'py-24'} px-4 sm:px-6 md:px-8 bg-surface-container-low`}
+      className={`${standalone ? 'landing-page portfolio-standalone pt-28 md:pt-32 pb-20 md:pb-24' : 'py-24'} px-4 sm:px-6 md:px-8 bg-surface-container-low`}
       id='portfolio'
     >
       <div className='max-w-7xl mx-auto'>
@@ -138,11 +138,12 @@ export function Portfolio({
           </a>
         )}
         {standalone ? (
-          <header className='portfolio-standalone-header mb-10 md:mb-14 max-w-4xl rounded-3xl border border-outline-variant/20 p-6 md:p-9'>
-            <h1 className='text-4xl md:text-6xl font-bold mb-5 tracking-tight font-headline text-on-surface'>
+          <header className='portfolio-standalone-header landing-hero seo-page-hero mb-10 md:mb-14'>
+            <p className='section-kicker landing-kicker'>{lang === 'he' ? 'CodeCrafter · משה שוורצברג' : 'CodeCrafter · Moshe Schwartzberg'}</p>
+            <h1 className='text-editorial-hero'>
               {t.portfolio.allHeadline}
             </h1>
-            <p className='text-lg md:text-xl text-on-surface-variant font-light leading-relaxed'>
+            <p className='text-lg md:text-xl text-on-surface-variant leading-relaxed'>
               {t.portfolio.allSubline}
             </p>
           </header>
