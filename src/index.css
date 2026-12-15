@@ -1632,3 +1632,68 @@ html[dir='rtl'] .wa-panel form button svg {
   min-width: 0;
   overflow-wrap: anywhere;
 }
+
+/* Canonical landing pages share the homepage’s editorial grid, palette and typography. */
+.landing-page::before { display: none; }
+
+.landing-page .breadcrumbs ol {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.landing-page .landing-hero {
+  isolation: isolate;
+  padding: clamp(1.35rem, 5vw, 4.5rem);
+  border-radius: clamp(1.25rem, 3vw, 2.5rem);
+  border: 1px solid rgb(219 193 186 / 65%);
+  background-color: var(--color-surface);
+  background-image:
+    linear-gradient(90deg, rgb(148 68 46 / 6%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(148 68 46 / 6%) 1px, transparent 1px),
+    radial-gradient(ellipse at 86% 20%, rgb(148 68 46 / 13%), transparent 58%),
+    radial-gradient(ellipse at 10% 100%, rgb(0 104 93 / 11%), transparent 53%);
+  background-size: 40px 40px, 40px 40px, auto, auto;
+}
+
+.landing-page .landing-hero:not(.landing-hero-with-image) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.landing-page .landing-hero h1 {
+  font-size: clamp(2.1rem, 5.4vw, 4.65rem);
+  overflow-wrap: anywhere;
+}
+
+.landing-page .landing-hero-with-image h1 { font-size: clamp(2.1rem, 4.4vw, 4.1rem); }
+.landing-page .landing-hero .landing-kicker { margin-block-end: 1rem; }
+.landing-page .landing-hero-copy > p:not(.landing-kicker) { max-width: 66ch; }
+.landing-page .landing-media { border-radius: 1.65rem; }
+.landing-page .landing-content-grid { gap: clamp(1rem, 2vw, 1.6rem); }
+
+.landing-page .seo-content-card {
+  border-radius: 1.5rem;
+  border-block-start: 3px solid rgb(148 68 46 / 30%);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.landing-page .seo-content-card:nth-child(even) { border-block-start-color: rgb(0 104 93 / 34%); }
+.landing-page .seo-page-jump-nav .landing-nav-dot {
+  width: .45rem;
+  height: .45rem;
+  min-width: .45rem;
+  padding: 0;
+  background: var(--color-primary);
+}
+
+.landing-page .seo-faq,
+.landing-page .seo-related {
+  border-radius: 1.5rem;
+}
+
+[dir='rtl'] .landing-page .landing-hero {
+  background-image:
+    linear-gradient(90deg, rgb(148 68 46 / 6%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(148 68 46 / 6%) 1px, transparent 1px),
+    radial-gradient(ellipse at 14% 20%, rgb(148 68 46 / 13%), transparent 58%),
+    radial-gradient(ellipse at 90% 100%, rgb(0 104 93 / 11%), transparent 53%);
+}
